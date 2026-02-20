@@ -1,5 +1,5 @@
 Two visualizers for hierarchical graph rewriting are available;
-[UNYO-UNYO](http://www.ueda.info.waseda.ac.jp/wakako/wiki/index.php?UNYO-UNYO) (in Japanese) and Graphene.
+UNYO-UNYO and Graphene.
 
 <!--English version of the UNYO-UNYO 3G info will be available below shortly.-->
 The basic information of UNYO-UNYO (sometimes called UNYO-UNYO 3G) is given below.
