@@ -7,9 +7,9 @@ An LMNtal program is written as an LMNtal process that represents hierarchical g
 
 | syntactic category | form                                                     | description                                                                                  |
 | ------------------ | -------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| **atoms**          | $ p(X_1,\dots,X_n) $                                     | a graph node with a symbolic **name** $ p $ and an ordered sequence of **links** $ X_i $     |
-| **cells**          | $ \{ \textit{Process}\,\} $ $ m\{ \textit{Process}\,\} $ | a process enclosed with a **membrane** (curly braces), optionally with a membrane name $ m $ |
-| **rules**          | $ (\textit{Head}\ \texttt{:-}\ \textit{Body}\,) $        | a rewrite rule for processes, explained below                                                |
+| **atoms**          |$p(X_1,\dots,X_n)$                                      | a graph node with a symbolic **name**$p$and an ordered sequence of **links**$X_i$    |
+| **cells**          |$\{ \textit{Process}\,\}$<br>$m\{ \textit{Process}\,\}$| a process enclosed with a **membrane** (curly braces), optionally with a membrane name$m$|
+| **rules**          |$(\textit{Head}\ \texttt{:-}\ \textit{Body}\,)$       | a rewrite rule for processes, explained below                                                |
 
 The elements of a multiset are either separated by commas (e.g., a(X), b(X)) or terminated by periods (e.g., a(X). b(X).). 
 
@@ -38,12 +38,12 @@ LMNtal comes with a special atom '=', called a **connector**, as will be describ
 Atoms with *n* links are often used to represent (*n*-1)-ary terms, where the *n*th link of the atom represents the "entry point" of the term.
 Since each link name occurs at most twice, we can abbreviate
 
-$ p(s_1,\dots,s_m),\ q(t_1,\dots,t_n) $
+$p(s_1,\dots,s_m),\ q(t_1,\dots,t_n)$
 
 to
-$ p(s_1,\dots,s_{k-1}, q(t_1,\dots,t_{n-1}),s_{k+1},\dots,s_m) $ 
+$p(s_1,\dots,s_{k-1}, q(t_1,\dots,t_{n-1}),s_{k+1},\dots,s_m)$
 
-if $ t_n $ and $ s_k $ are the same link name.  For example,
+if$t_n$and$s_k$are the same link name.  For example,
 ```
  c(A,L1,L0),c(B,L2,L1),n(L2),1(A),2(B)
 ```
@@ -58,8 +58,8 @@ This can be written also as
 because LMNtal regards `c(1,c(2,n),L0)` and `L0=L1, c(1,c(2,n),L1)` as identical (see Connectors below) and we can use the term notation for the latter to obtain `L0=c(1,c(2,n))`.
 
 Abbreviated form is provided also for membranes.  For an atom name *p* and a membrane,
-$ p(\dots, \{\dots\}, \dots) $ stands for a process
-$ p(\dots, X, \dots), \{\texttt{+}X, \dots\} $ .
+$p(\dots, \{\dots\}, \dots)$stands for a process
+$p(\dots, X, \dots), \{\texttt{+}X, \dots\}$.
 
 ### List Notation
 
@@ -100,7 +100,7 @@ Connectors are typically used in the base case of a recursive definition:
 
 The basic syntax of a rule is
 
-$ (\textit{Head}\ \texttt{:-}\ \textit{Body}\,) $
+$(\textit{Head}\ \texttt{:-}\ \textit{Body}\,)$
 
 The enclosing parentheses can be omitted if periods are used to terminate the rule. Both of *Head* and *Body* are **process templates**.
 *Head* specifies processes to be rewritten and
@@ -114,22 +114,22 @@ will be explained in [[a separate section>Guards]].
 
 A process template is a multiset of the following:
 
-|syntactic category|form|description|
-|---|---|---|
-| **atoms** | $ p(X_1,\dots,X_n) $ | same as in a process |
-| **cells** | $ \{\textit{Template}\,\} $ <br> $ \{\textit{Template}\,\}/ $ <br> $ m\{\textit{Template}\,\} $ <br> $ m\{\textit{Template}\,\}/ $ | a process template enclosed with a membrane |
-| **rules** | $ (\textit{Head}\ \texttt{:-}\ \textit{Body}\,) $ | allowed only in a Body |
-| **process contexts** | $ \texttt{\$}p $ <br> $ \texttt{\$}p[X_1,\dots,X_n] $ <br> $ \texttt{\$}p[X_1,\dots,X_n\texttt{\|*}X] $ | matches a multiset of atoms and cells (see below) |
-| **rule contexts** | $ @p $ | matches a multiset of rules |
+| syntactic category   | form                                                                                                                               | description                                       |
+| -------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------- |
+| **atoms**            |$p(X_1,\dots,X_n)$                                                                                                              | same as in a process                              |
+| **cells**            |$\{\textit{Template}\,\}$ <br> $\{\textit{Template}\,\}/$ <br> $m\{\textit{Template}\,\}$ <br> $m\{\textit{Template}\,\}/$| a process template enclosed with a membrane       |
+| **rules**            |$(\textit{Head}\ \texttt{:-}\ \textit{Body}\,)$                                                                                 | allowed only in a Body                            |
+| **process contexts** |$`\$p`$ <br> $`\$p[X_1,\dots,X_n]`$ <br> $`\$p[X_1,\dots,X_n\texttt{\|*}X]`$                           | matches a multiset of atoms and cells (see below) |
+| **rule contexts**    |$@p$                                                                                                                            | matches a multiset of rules                       |
 
 A cell template with a membrane name only matches a cell with the same membrane name.  A cell template with '/' (the stable flag) only matches a **stable** cell, i.e., a cell containing no applicable rules inside it.
 
 ### Process Contexts
 
-A process context is a 'wildcard' for processes and represents a multiset of atoms and cells. The arguments $ X_1,\dots,X_n $ specify
-the set of free links that must exist in the matched process. The optional $ *X $ represents an arbitrary number of extra free links.
+A process context is a 'wildcard' for processes and represents a multiset of atoms and cells. The arguments$X_1,\dots,X_n$specify
+the set of free links that must exist in the matched process. The optional$*X$represents an arbitrary number of extra free links.
 
-The form $ \texttt{\$}p $ is an abbreviation of $ \texttt{\$} p\texttt{[|*}X] $, i.e., a multiset of atoms and cells with no constraints on the occurrences of free links.
+The form$\texttt{\$}p$is an abbreviation of$\texttt{\$} p\texttt{[|*}X]$, i.e., a multiset of atoms and cells with no constraints on the occurrences of free links.
 
 A process context must occur within a membrane in a head.
 Alternatively, it may either occur
@@ -140,10 +140,14 @@ Process contexts of the latter kinds are called **typed process contexts**;
 see [[Guards]] for details.
 
 You can abbreviate
-$ p(s_1,\dots,s_{k-1},X,s_{k+1},\dots,s_m),\,\texttt{\$}q[X] $
+```math
+p(s_1,\dots,s_{k-1},X,s_{k+1},\dots,s_m),\,\$q[X]
+```
 
 to
-$ p(s_1,\dots,s_{k-1},\texttt{\$}q,s_{k+1},\dots,s_m) $.
+```math
+p(s_1,\dots,s_{k-1},\$q,s_{k+1},\dots,s_m)$.
+```
 
 <!-- Note that the current implementation does not fully -->
 <!-- support process contexts with explicit arguments. -->
