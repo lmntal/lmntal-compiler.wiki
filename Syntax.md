@@ -108,7 +108,7 @@ The enclosing parentheses can be omitted if periods are used to terminate the ru
 Rules work only for the processes residing in the same membrane.
 
 The full syntax of a rule that contains *Guards*
-will be explained in [[a separate section>Guards]].
+will be explained in [a separate section](Guard).
 
 ### Process Templates
 
