@@ -146,7 +146,7 @@ p(s_1,\dots,s_{k-1},X,s_{k+1},\dots,s_m),\,\$q[X]
 
 to
 ```math
-p(s_1,\dots,s_{k-1},\$q,s_{k+1},\dots,s_m)$.
+p(s_1,\dots,s_{k-1},\$q,s_{k+1},\dots,s_m)
 ```
 
 <!-- Note that the current implementation does not fully -->
