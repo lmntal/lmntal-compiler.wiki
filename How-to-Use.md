@@ -1,4 +1,4 @@
-## LaViT: LMNtal Visual Tools
+# LaViT: LMNtal Visual Tools
 
 The LaViT IDE should be quite easy to use.  
 
@@ -10,7 +10,7 @@ To run your program, use one of the following buttons on the lower-left pane.
 
 Before writing your own program, it is recommended to start with examples in the 'demo' folder found in the explorer menu on the left.
 
-### **SLIM**
+## **SLIM**
 Run the program (LMNtal source or intermediate code) using the SLIM runtime.  Options can be specified by clicking the **'Option'** tab and choosing options under **'SLIM Options'**.  Options most commonly used include:
 - **--nd**: nondeterministic execution mode for state space construction
 - **-t**: trace mode: In ordinary execution mode, prints execution steps.  In nondeterministic execution mode, prints individual states and state transitions of the state space
@@ -19,18 +19,18 @@ Run the program (LMNtal source or intermediate code) using the SLIM runtime.  Op
 
 Details of all SLIM options can be viewed by specifying the **--help** option in the text box under **'SLIM Options'** and running SLIM.
 
-### **UNYO & Graphene**
+## **UNYO & Graphene**
 Invoke the UNYO-UNYO visualizer (using the Java runtime) and Graphene visualizer (using SLIM).
 
-### **StateViewer**
+## **StateViewer**
 Visualize and browse the state space of the program.  States and state transitions can be browsed by clicking the state transition diagram and specifying appropriate options in the lower-right pane.
 
 StateViewer internally runs SLIM with the **--nd** (nondeterministic execution) option.  Other options given to SLIM can be specified by clicking the 'Option' tab and choosing options under **'StateViewer SLIM Options'**.
 
-### **Compile**
+## **Compile**
 Invoke the LMNtal compiler to generate intermediate code.  Used when you wish to view the intermediate code.
 
-## LTL Model Checking
+# LTL Model Checking
 
 To model-check your program, click the **LTL model check** tab of the upper-right pane,
 
@@ -51,7 +51,7 @@ You can save and load the set of propositional symbols and a LTL formula (that c
 
 For further details, see [LaViT](http://www.ueda.info.waseda.ac.jp/lmntal/lavit/) (in Japanese).
 
-## LMNtal Java
+# LMNtal Java
 
 The old page describing the use of LMNtal Java has been moved.
 See [[How to Use LMNtal Java]] for details.
