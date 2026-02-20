@@ -17,5 +17,3 @@ Advanced Features
 - [Modules](https://github.com/lmntal/lmntal-compiler/wiki/Modules)
 - [Foreign Language Interface](https://github.com/lmntal/lmntal-compiler/wiki/Foreign-Language-Interface)
 - [Library Reference](https://github.com/lmntal/lmntal-compiler/wiki/Library-Reference)
-
-- [[Introduction]]
