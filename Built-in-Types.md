@@ -27,7 +27,7 @@ Here we describe the first approach that is provided by built-in rules *that are
 
  <!-- int(+Float,-Int)           - cast -->
  float(+Int,-Float)         - cast
-- `'+'(+L,+M,-N)` integer addition, similarly for **`'-'`**, **`'#'};**, **`'/'`**, **`mod`**
+- `'+'(+L,+M,-N)` integer addition, similarly for **`'-'`**, **`'*'`**, **`'/'`**, **`mod`**
 - `'+.'(+A,+B,-C)` floating-point addition, similarly for **`'-.'`**, **`'#.'`**, **`'/.'`**
 
 Arithmetic operations can also be specified in the [[Guards]] of rules, in which case the operations are performed as part of reduction.  See [[Guards]] for further details.
