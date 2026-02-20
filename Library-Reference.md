@@ -1,6 +1,6 @@
 # Library Reference
 
-- [Library array](#array)
+- [[Library array]]
 - [Library array2D](#array2D)
 - [Library atom](#atom)
 - [Library boolean](#boolean)
