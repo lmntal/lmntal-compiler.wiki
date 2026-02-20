@@ -23,8 +23,8 @@ The power of LMNtal comes from two structuring mechanisms,
 
 The figure below (click to enlarge) illustrates how hierarchical graphs allow you to represent various concepts appearing in computer science. 
 
-<!-- #ref(diagrams.png,left,12%,around);
-// http://www.ueda.info.waseda.ac.jp/lmntal/image/diagrams-low.png -->
+<img width="500" alt="around" src="https://github.com/user-attachments/assets/b884f4d5-1c75-4d35-ad8c-99e7dfe817ae" />
+
 
 ## State-space search and model checking with LMNtal and LaViT
 
@@ -34,7 +34,9 @@ The LMNtal model checker is unique in three ways: (i) the modeling language itse
 
 Firstly, LMNtal allows extremely terse representation of some transition systems.  For example, with only one rewrite rule, the state space of the Tower of Hanoi can be constructed and visualized (click the image to enlarge and view the program).  This conciseness is thanks to the powerful symmetry reduction mechanism inherent in the hierarchical graph representation of states.
 
-<!-- #ref(./hanoi5.png,20%,center,around); -->
+
+<img width="500" alt="hanoi" src="https://github.com/user-attachments/assets/723b6692-aa0c-4cfc-9f34-e1dde16411bb" />
+
 Secondly, LaViT's state-space visualizer demonstrates that it is extremely useful for *understanding* as well as *debugging* your models and programs.  LaViT can be and has been used to run and visualize diverse examples taken from the fields of model checking, concurrency and AI search.
 <!-- #img(,clear); -->
 
