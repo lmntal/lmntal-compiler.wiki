@@ -2,7 +2,8 @@
 
 The LaViT IDE should be quite easy to use.  
 
-<img width="830" height="483" alt="image" src="https://github.com/user-attachments/assets/29665a5b-7614-42fc-8b9f-6f79c9a936c5" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/d839be39-7b2a-4f37-bb82-84f83398b850" />
+
 
 The upper-left pane is for
 editing programs, while the upper-right pane shows system output.
@@ -34,7 +35,7 @@ Invoke the LMNtal compiler to generate intermediate code.  Used when you wish to
 
 To model-check your program, click the **LTL model check** tab of the upper-right pane,
 
-<img width="442" height="257" alt="image" src="https://github.com/user-attachments/assets/8b6bfaee-3c63-4b79-b5b4-f614b1c6f2e6" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/b1ffd760-b150-49c2-a71e-9b46338e69e1" />
 
 and proceed as follows:
 
