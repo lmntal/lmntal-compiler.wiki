@@ -126,10 +126,10 @@ A cell template with a membrane name only matches a cell with the same membrane 
 
 ### Process Contexts
 
-A process context is a 'wildcard' for processes and represents a multiset of atoms and cells. The arguments$X_1,\dots,X_n$specify
-the set of free links that must exist in the matched process. The optional$*X$represents an arbitrary number of extra free links.
+A process context is a 'wildcard' for processes and represents a multiset of atoms and cells. The arguments $`X_1,\dots,X_n`$ specify
+the set of free links that must exist in the matched process. The optional $`*X`$ represents an arbitrary number of extra free links.
 
-The form$`\$p`$is an abbreviation of$`\$ p\texttt{[|*}X]`$, i.e., a multiset of atoms and cells with no constraints on the occurrences of free links.
+The form $`\$p`$ is an abbreviation of $`\$ p\texttt{[|*}X]`$ , i.e., a multiset of atoms and cells with no constraints on the occurrences of free links.
 
 A process context must occur within a membrane in a head.
 Alternatively, it may either occur
