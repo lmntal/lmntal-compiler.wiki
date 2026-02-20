@@ -51,8 +51,3 @@ Examples of propositional symbols and LTL formulas can be found by opening the p
 You can save and load the set of propositional symbols and a LTL formula (that can be numbered from 0 to 9) using the "LTL File" feature on the lower-right. 
 
 For further details, see [LaViT](http://www.ueda.info.waseda.ac.jp/lmntal/lavit/) (in Japanese).
-
-# LMNtal Java
-
-The old page describing the use of LMNtal Java has been moved.
-See [[How to Use LMNtal Java]] for details.
