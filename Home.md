@@ -72,4 +72,4 @@ a,a,a,a,a,a, (a,a :- {a}), ({$p,a},{$q} :- $p,$q)
 ### Sample Input 2
 [[Download]] (append.lmn) -->
 
-mailto: lmntal \_AtSign_ ueda.info.waseda.ac.jp
+mailto: lmntal \_AtSign_ uedalab.jp
