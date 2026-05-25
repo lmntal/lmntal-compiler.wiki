@@ -4,7 +4,7 @@
 
 # Downloading LaViT:  LMNtal Visual Tools (recommended)
 
-The simplest way to get started with LMNtal is to **[download LaViT (click here)](https://www.ueda.info.waseda.ac.jp/lmntal/lavit/index.php?Download)**, an integrated development environment (IDE) for LMNtal.
+The simplest way to get started with LMNtal is to **[download LaViT (click here)](https://www.uedalab.jp/lmntal/lavit/index.php?Download)**, an integrated development environment (IDE) for LMNtal.
 LaViT comes with the whole family of LMNtal subsystems: compiler, runtime, model checker, and visualizer.
 
 
